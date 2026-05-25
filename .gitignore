@@ -1,0 +1,9 @@
+headers
+resources
+out
+target/
+*.log
+*.dll
+*.so
+*.dylib
+.DS_Store
